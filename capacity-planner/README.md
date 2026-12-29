@@ -28,4 +28,4 @@ Before using these estimates, measure service rate with a representative token m
 
 The model assumes identical warm replicas and constant arrivals. It omits startup delay, shared bottlenecks, placement fragmentation and correlated failures. A slot represents a complete replica placement, which may require multiple GPUs.
 
-AI-assisted portfolio exercise. All numbers are synthetic. This is a planning model, not a live Kubernetes controller.
+Capacity planning exercise. All numbers are synthetic. This is a planning model, not a live Kubernetes controller.
