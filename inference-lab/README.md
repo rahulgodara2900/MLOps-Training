@@ -35,4 +35,4 @@ Save the following as trace.jsonl and run `python lab.py --trace trace.jsonl`. U
 
 Expect a nearest-rank p95 of 100 ms and throughput of 11 / 0.19 = 57.89 tokens/s. Overlapping requests share elapsed time. Mean step latency averages per-request estimates, excluding single-token requests. A real comparison needs repeated runs and representative arrival patterns, prompt lengths, cache state and queueing.
 
-AI-assisted educational project using synthetic data. No customer traces or GPU benchmark results.
+Educational project using synthetic data. No customer traces or GPU benchmark results.
